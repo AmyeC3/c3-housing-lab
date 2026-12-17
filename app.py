@@ -251,7 +251,7 @@ mapped_sites["marker_radius"] = 95
 map_col, detail_col = st.columns([1.7, 1], gap="large")
 
 with map_col:
-    st.markdown('<div class="section-kicker">01 / Project geography</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section-kicker"> Project geography</div>', unsafe_allow_html=True)
     st.subheader("Los Angeles project map")
     st.caption(
         f"{len(mapped_sites):,} source site records with usable coordinates across "
@@ -311,7 +311,7 @@ with map_col:
         st.caption("Select a mint marker to open its project profile. Each marker represents a source site record.")
 
 with detail_col:
-    st.markdown('<div class="section-kicker">02 / Project profile</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section-kicker">0Project profile</div>', unsafe_allow_html=True)
     selected_project_number = None
     try:
         selected_objects = map_event.selection.get("objects", {}) if map_event else {}
@@ -368,7 +368,7 @@ with detail_col:
 
 # Filtered project list
 st.markdown("---")
-st.markdown('<div class="section-kicker">03 / Project register</div>', unsafe_allow_html=True)
+st.markdown('<div class="section-kicker">Project register</div>', unsafe_allow_html=True)
 st.subheader("Browse the projects")
 display_cols = [
     c for c in [
