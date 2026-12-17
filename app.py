@@ -170,7 +170,7 @@ units_total = projects["_units"].sum(min_count=1)
 
 # Header
 st.markdown('<div class="eyebrow">C3 HOUSING LAB · LOS ANGELES</div>', unsafe_allow_html=True)
-st.markdown('<div class="hero-title">Public Investment.<br/> Public Accountability.</div>', unsafe_allow_html=True)
+st.markdown('<div class="hero-title">Public Investment.<br>Public Accountability.</div>', unsafe_allow_html=True)
 st.markdown(
     '<div class="hero-sub">An open, public-interest view of housing investment and the projects it supports.</div>',
     unsafe_allow_html=True,
@@ -251,7 +251,7 @@ mapped_sites["marker_radius"] = 95
 map_col, detail_col = st.columns([1.7, 1], gap="large")
 
 with map_col:
-    st.markdown('<div class="section-kicker"> Project geography</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section-kicker">Project geography</div>', unsafe_allow_html=True)
     st.subheader("Los Angeles project map")
     st.caption(
         f"{len(mapped_sites):,} source site records with usable coordinates across "
@@ -352,7 +352,7 @@ with detail_col:
         st.markdown(f"**Reported LAHD financing**  \n{money(project.get('_financing'))}")
         project_units_value = project.get("_units")
         project_units_text = "Not reported" if pd.isna(project_units_value) else f"{project_units_value:,.0f}"
-        st.markdown(f"**Reported project units**  \\n{project_units_text}")
+        st.markdown(f"**Reported project units**  \n{project_units_text}")
         st.markdown(f"**In-service date**  \n{project.get('in_service_date', 'Not reported')}")
         st.markdown("</div>", unsafe_allow_html=True)
 
