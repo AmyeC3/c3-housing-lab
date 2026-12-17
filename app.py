@@ -311,7 +311,7 @@ with map_col:
         st.caption("Select a mint marker to open its project profile. Each marker represents a source site record.")
 
 with detail_col:
-    st.markdown('<div class="section-kicker">0Project profile</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section-kicker">Project profile</div>', unsafe_allow_html=True)
     selected_project_number = None
     try:
         selected_objects = map_event.selection.get("objects", {}) if map_event else {}
