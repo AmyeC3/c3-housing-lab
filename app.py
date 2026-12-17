@@ -170,7 +170,8 @@ units_total = projects["_units"].sum(min_count=1)
 
 # Header
 st.markdown('<div class="eyebrow">C3 HOUSING LAB · LOS ANGELES</div>', unsafe_allow_html=True)
-st.markdown('<div class="hero-title">Public Investment.<br>Public Accountability.</div>', unsafe_allow_html=True)
+st.markdown('<div class="hero-title">C3 Housing Lab</div>', unsafe_allow_html=True)
+st.markdown('<div class="hero-sub">Public Investment.<br>Public Accountability.</div>', unsafe_allow_html=True)
 st.markdown(
     '<div class="hero-sub">An open, public-interest view of housing investment and the projects it supports.</div>',
     unsafe_allow_html=True,
@@ -251,7 +252,7 @@ mapped_sites["marker_radius"] = 95
 map_col, detail_col = st.columns([1.7, 1], gap="large")
 
 with map_col:
-    st.markdown('<div class="section-kicker">Project geography</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section-kicker">Project Geography</div>', unsafe_allow_html=True)
     st.subheader("Los Angeles project map")
     st.caption(
         f"{len(mapped_sites):,} source site records with usable coordinates across "
@@ -311,7 +312,7 @@ with map_col:
         st.caption("Select a mint marker to open its project profile. Each marker represents a source site record.")
 
 with detail_col:
-    st.markdown('<div class="section-kicker">Project profile</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section-kicker">Project Profile</div>', unsafe_allow_html=True)
     selected_project_number = None
     try:
         selected_objects = map_event.selection.get("objects", {}) if map_event else {}
@@ -342,7 +343,6 @@ with detail_col:
 
         st.markdown(f"### {project.get('name', 'Project name not reported')}")
         st.caption(f"LAHD project number · {selected_project_number}")
-        st.markdown('<div class="glass-panel">', unsafe_allow_html=True)
         st.markdown(f"**Development stage**  \n{project.get('development_stage', 'Not reported')}")
         st.markdown(f"**Address**  \n{project.get('address', 'Not reported')}")
         st.markdown(f"**Developer**  \n{project.get('developer', 'Not reported')}")
@@ -354,7 +354,6 @@ with detail_col:
         project_units_text = "Not reported" if pd.isna(project_units_value) else f"{project_units_value:,.0f}"
         st.markdown(f"**Reported project units**  \n{project_units_text}")
         st.markdown(f"**In-service date**  \n{project.get('in_service_date', 'Not reported')}")
-        st.markdown("</div>", unsafe_allow_html=True)
 
         st.markdown("**Site records in the source**")
         site_cols = [c for c in ["site_cd", "address", "site_units", "longitude", "latitude"] if c in project_sites]
@@ -368,7 +367,7 @@ with detail_col:
 
 # Filtered project list
 st.markdown("---")
-st.markdown('<div class="section-kicker">Project register</div>', unsafe_allow_html=True)
+st.markdown('<div class="section-kicker">Project Register</div>', unsafe_allow_html=True)
 st.subheader("Browse the projects")
 display_cols = [
     c for c in [
