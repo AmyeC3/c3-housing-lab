@@ -305,7 +305,7 @@ with map_col:
             use_container_width=True,
             height=570,
             on_select="rerun",
-            selection_mode="single",
+            selection_mode="single-object",
             key="lahd_project_map",
         )
         st.caption("Select a mint marker to open its project profile. Each marker represents a source site record.")
