@@ -171,7 +171,7 @@ units_total = projects["_units"].sum(min_count=1)
 # Header
 st.markdown('<div class="eyebrow">C3 HOUSING LAB · LOS ANGELES</div>', unsafe_allow_html=True)
 st.markdown('<div class="hero-title">C3 Housing Lab</div>', unsafe_allow_html=True)
-st.markdown('<div class="hero-title">Public Investment.<br>Public Accountability.</div>', unsafe_allow_html=True)
+st.markdown('<div class="subheader">Public Investment.<br>Public Accountability.</div>', unsafe_allow_html=True)
 st.markdown(
     '<div class="hero-sub">An open, public-interest view of housing investment and the projects it supports.</div>',
     unsafe_allow_html=True,
